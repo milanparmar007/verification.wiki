@@ -296,8 +296,8 @@ let g:ctrlp_max_files = 0
  #      cshrc
 
 #!/bin/csh -w
-## Add these lines to your ~/.cshrc.mine file on the linux grace machines...
-## don't worry too much about what they mean.
+#Add these lines to your ~/.cshrc.mine file on the linux grace machines...
+#don't worry too much about what they mean.
 
 set     red="%{\033[1;31m%}"
 set   green="%{\033[0;32m%}"
@@ -355,7 +355,7 @@ setenv trunk_path "$yyy_PATH/trunk"
 
 alias CTAGS_SET "cd $trunk_path ; find . -name '*.sv' -o -name '*.svh' | ctags -L -;cp tags ~/.vim/"
 
-# echo "hi 7" # debug
+#echo "hi 7" # debug
 setenv ps_vsim `ps -aux | grep "milan.*vsim" | awk '{print $2, $9, $10, $22 $23 $24 $25 $26 $27 $28}'`
 alias sm 'source /home/milanp/.cshrc'
 alias svir 'svn info | grep Revision'
