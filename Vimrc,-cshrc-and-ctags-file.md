@@ -64,8 +64,7 @@
 --regex-vhdl=/^[ \t]*procedure[ \t]+([a-z0-9_]+) *(\([^\)]\))?[ \t]*;/\1/x,procedure declarations/i
 --regex-vhdl=/^[ \t]*procedure[ \t]+([a-z0-9_]+) *(\([^\)]\))?[ \t]+is/\1/y,procedure bodies/i
 
----------------------------------------------------------------------
---->                   #   vimrc file                              <---
+   #   vimrc file                              
 "colorscheme desert256
 "colorscheme slate
 "colorscheme night
@@ -294,28 +293,11 @@ let g:ctrlp_custom_ignore = {
 " No limit of files
 let g:ctrlp_max_files = 0
 
----------------------------------------------------------------------------------------
------>            #      cshrc                      <-------------------------------------
+ #      cshrc
 
 #!/bin/csh -w
 ## Add these lines to your ~/.cshrc.mine file on the linux grace machines...
 ## don't worry too much about what they mean.
-
-## Colors!
-## 30 - black
-## 31 - red
-## 32 - green
-## 33 - yellow
-## 34 - blue
-## 35 - magenta
-## 36 - cyan
-## 37 - white
-## 0 - normal
-## 1 - bold
-## 2 - normal again
-## 3 - background color
-## 4 - underline the text
-## 5 - blinking
 
 set     red="%{\033[1;31m%}"
 set   green="%{\033[0;32m%}"
@@ -324,11 +306,11 @@ set    blue="%{\033[1;34m%}"
 set magenta="%{\033[1;35m%}"
 set    cyan="%{\033[1;36m%}"
 set   white="%{\033[0;37m%}"
-set     end="%{\033[0m%}" # This is needed at the end... :(
+set     end="%{\033[0m%}" ##This is needed at the end... :(
 
-## Setting the actual prompt.  I made two separate versions for you to try, pick
-## whichever one you like better, and change the colors as you want.  Just don't
-## mess with the ${end} guy in either line...  Comment out or delete the prompt you don't use.
+#Setting the actual prompt.  I made two separate versions for you to try, pick
+#whichever one you like better, and change the colors as you want.  Just don't
+#mess with the ${end} guy in either line...  Comment out or delete the prompt you don't use.
 
 #set prompt="${green}%n${blue}@%m ${white}%~ ${green}%%${end} "
 #set prompt="[${green}%n${blue}@%m ${white}%~ ]${end} "
